@@ -1,0 +1,6 @@
+import random
+
+words = ['apple', 'banana', 'cherry', 'date', 'elderberry', 'fig', 'grapefruit', 'honeydew', 'kiwi', 'lemon']
+
+random.shuffle(words)
+print(words)
